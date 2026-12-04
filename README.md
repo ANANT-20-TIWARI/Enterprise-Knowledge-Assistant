@@ -1,5 +1,8 @@
 # Enterprise Knowledge Assistant
-Upload a text document, ask a question, and get the most relevant paragraphs (keyword search).
+
+A document search web app: upload a text file, ask a question, and get the most relevant paragraphs (keyword search).
+
+**Live demo:** https://anant-20-tiwari-enterprise-knowledge-assistant-app-nvujuv.streamlit.app/
 
 ## Run
 `pip install -r requirements.txt`
