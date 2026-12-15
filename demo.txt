@@ -1,3 +1,11 @@
-Leave policy: employees get 20 leaves per year.
+Leave policy: Every employee gets 20 paid leaves per year. Leave requests must be approved by the manager.
 
-The office will open at 9 am.
+Office timings: The office is open from 9 am to 6 pm, Monday to Friday.
+
+Salary: Salary is credited to the employee bank account on the last working day of each month.
+
+Work from home: Employees can work from home two days per week with team lead approval.
+
+IT support: For password reset or laptop problems, email the IT helpdesk.
+
+Dress code: Employees should wear formal clothes from Monday to Thursday and casual clothes on Friday.
